@@ -1,6 +1,6 @@
-# 作業二：MNIST 手寫數字辨識 (CNN) 與 Kaggle 實戰
+# 課程實作二：MNIST 手寫數字辨識 (CNN) 與 Kaggle 實戰
 
-本專案採用卷積神經網路 (CNN) 挑戰 Kaggle 的 [Digit Recognizer](https://www.kaggle.com/competitions/digit-recognizer) 競賽。
+本實作採用卷積神經網路 (CNN) 挑戰 Kaggle 的 [Digit Recognizer](https://www.kaggle.com/competitions/digit-recognizer) 競賽。
 
 ## Kaggle 競賽成績
 ![Kaggle Score](score.png)
