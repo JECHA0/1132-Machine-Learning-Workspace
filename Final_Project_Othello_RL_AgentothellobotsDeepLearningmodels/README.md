@@ -1,4 +1,4 @@
-# 期末課程實作專案：基於 ResNet 與強化學習的黑白棋 (Othello) AI
+# 期末課程實作專案：以強化學習與 ResNet-SE 網路的6x6黑白棋模型
 
 本實作專案的核心是採用**強化學習**中的**自我對弈 (Self-Play)** 策略，並結合了先進的深度神經網路架構 **ResNet with Squeeze-and-Excitation (SE) blocks**，從零開始打造一個具備強大競爭力的 6x6 黑白棋 AI。
 
